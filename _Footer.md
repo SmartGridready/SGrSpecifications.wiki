@@ -1,6 +1,6 @@
 **Für eine Zukunft voller Energie, die kommuniziert.**
 
-STANDORT
+### STANDORT
 
 Falkenplatz 11
 Postfach
