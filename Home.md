@@ -4,4 +4,7 @@
 
 ## Technical documentation
 
+### Architecture
+https://github.com/SmartgridReady/SGrSpecifications#architecture
+
 ## Declaration processes
