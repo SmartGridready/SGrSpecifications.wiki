@@ -1,0 +1,1 @@
+**Für eine Zukunft voller Energie, die kommuniziert.**
