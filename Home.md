@@ -3,6 +3,7 @@
 ## Purpose of this Repository
 
 ## Technical documentation
+- [SGr Stufenmodell](Stufenmodell)
 
 [Architecuture](https://github.com/SmartgridReady/SGrSpecifications#architecture)
 
